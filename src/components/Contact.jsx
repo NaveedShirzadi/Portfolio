@@ -7,7 +7,7 @@ export default function Contact() {
       <div className="section-body">
         <p className="contact-text">
           I'm looking for fintech and financial software engineering
-          internships. If you work in that space, or know someone who does, a
+          roles. If you work in that space, or know someone who does, a
           short note is plenty. I'm happy to share my resume or walk through any
           of these projects.
         </p>
@@ -41,6 +41,16 @@ export default function Contact() {
               rel="noreferrer"
             >
               Resume
+            </a>
+          )}
+          {profile.cv && (
+            <a
+              className="btn btn-secondary"
+              href={profile.cv}
+              target="_blank"
+              rel="noreferrer"
+            >
+              CV
             </a>
           )}
         </div>
