@@ -109,6 +109,13 @@ export default function ProjectPage({ slug }) {
         </section>
       )}
 
+      {project.story?.map(({ title: heading, text }) => (
+        <section key={heading} className="page-part story">
+          <h2>{heading}</h2>
+          <p>{text}</p>
+        </section>
+      ))}
+
       {project.code && (
         <section className="page-part">
           <h2>The code</h2>

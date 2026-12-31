@@ -481,6 +481,24 @@ ul {
   margin-top: 8px;
 }
 
+.story {
+  gap: 8px;
+  max-width: 720px;
+}
+
+.story h2 {
+  font-size: 20px;
+}
+
+.story p {
+  font-size: 17px;
+  color: var(--ink-soft);
+}
+
+.story + .story {
+  margin-top: -16px;
+}
+
 .step-list {
   max-width: 720px;
 }
